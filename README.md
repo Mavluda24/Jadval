@@ -1,0 +1,2 @@
+# Jadval
+ro'yxat
